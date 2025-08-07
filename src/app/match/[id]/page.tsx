@@ -2,6 +2,7 @@ import { ScoreCard } from "@/components/match/ScoreCard";
 import { TeamDisplay } from "@/components/match/TeamDisplay";
 import { MatchUpdatesFeed } from "@/components/match/MatchUpdatesFeed";
 import { Leaderboard } from "@/components/match/Leaderboard";
+import { PostMatchAnalysis } from "@/components/match/PostMatchAnalysis";
 
 export default function MatchDetailPage({ params }: { params: { id: string } }) {
     return (
@@ -10,6 +11,7 @@ export default function MatchDetailPage({ params }: { params: { id: string } }) 
                 <div className="lg:col-span-2 space-y-8">
                     <ScoreCard matchId={params.id} />
                     <TeamDisplay />
+                    <PostMatchAnalysis />
                 </div>
                 <div className="space-y-8">
                     <Leaderboard />
