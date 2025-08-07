@@ -8,6 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { ListFilter } from 'lucide-react';
+import { Card } from '@/components/ui/card';
 
 const allContests = [
     { id: 'c1', name: 'Mega Contest - IND vs AUS', prizePool: 10000000, entryFee: 49, matchId: '1', tags: ['Mega'] },
