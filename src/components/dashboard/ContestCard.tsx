@@ -9,6 +9,7 @@ type Contest = {
   prizePool: string;
   entryFee: string;
   matchId: string;
+  tags?: string[];
 };
 
 interface ContestCardProps {
